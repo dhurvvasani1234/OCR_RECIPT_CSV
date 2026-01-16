@@ -32,6 +32,28 @@ git clone https://github.com/yourusername/receipt-ocr-extractor.git
 cd main.py
 
 # Install dependencies
+
+
+
+
+# Installation Guide
+
+## Prerequisites
+
+- Python 3.8 or higher
+- Tesseract OCR
+- Git (optional)
+
+## Step 1: Install Python
+
+### Windows
+1. Download Python from [python.org](https://www.python.org/downloads/)
+2. Run installer, check "Add Python to PATH"
+3. Verify installation: `python --version`
+
+### Mac
+```bash
+brew install python
 pip install -r requirements.txt
 
 # Install Tesseract OCR
